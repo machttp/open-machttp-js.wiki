@@ -13,7 +13,7 @@
 * [[MacHTTP-js Javascript Functions]]
 
 **Other Resources**
-* [MacHTTP.org Web Site]
+* [MacHTTP.org Web Site](http://machttp.org/)
 * MacHTTP-js Google Groups Discussion
 * MacHTTP on Twitter
 * MacHTTP on Facebook
