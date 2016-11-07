@@ -14,6 +14,6 @@
 
 **Other Resources**
 * [MacHTTP.org Web Site](http://machttp.org/)
-* MacHTTP-js Google Groups Discussion
-* MacHTTP on Twitter
+* [MacHTTP-js Google Groups Discussion](https://groups.google.com/forum/#!forum/machttp-js)
+* [MacHTTP on Twitter](https://twitter.com/machttp)
 * MacHTTP on Facebook
